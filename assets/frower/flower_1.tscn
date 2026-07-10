@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d2ee3rk1im2p"]
 
-[ext_resource type="PackedScene" uid="uid://cflt60ygxm71c" path="res://Evgen/flower1_2/flower1.glb" id="1_g6qm1"]
-[ext_resource type="Texture2D" uid="uid://cif500l01h1ms" path="res://Evgen/flower1_2/flower1_0.png" id="2_776f0"]
+[ext_resource type="PackedScene" uid="uid://d0nwmwvf2t34p" path="res://assets/frower/flower1.glb" id="1_g6qm1"]
+[ext_resource type="Texture2D" uid="uid://cfsu5mef8cwdv" path="res://assets/frower/flower1_0.png" id="2_776f0"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cxdiw"]
 transparency = 2
