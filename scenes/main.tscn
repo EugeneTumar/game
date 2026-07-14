@@ -1,14 +1,17 @@
 [gd_scene format=3 uid="uid://15jjso3mn1w0"]
 
-[ext_resource type="PackedScene" uid="uid://d2ee3rk1im2p" path="res://assets/frower/flower_1.tscn" id="1_o5qli"]
+[ext_resource type="Script" uid="uid://bqa55ix0t1bar" path="res://scripts/player/Player.gd" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://d2ee3rk1im2p" path="res://assets/frower/flower_1.tscn" id="2_0wfyh"]
 
 [node name="Node3D" type="Node3D" unique_id=1056473060]
 
-[node name="Camera3D" type="Camera3D" parent="." unique_id=761205793]
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=1173781889]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.014129519, 1.3974781, 2.800002)
+script = ExtResource("1_o5qli")
 
-[node name="flower1" parent="." unique_id=343253554 instance=ExtResource("1_o5qli")]
-transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, -4.422016, -9.536743e-07, -1.8051281)
+[node name="CameraPivot" type="Node3D" parent="CharacterBody3D" unique_id=145523907]
 
-[node name="flower2" parent="." unique_id=151151936 instance=ExtResource("1_o5qli")]
-transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 1.1679134, 0, -6.608062)
+[node name="Camera3D" type="Camera3D" parent="CharacterBody3D/CameraPivot" unique_id=761205793]
+
+[node name="flower1" parent="." unique_id=343253554 instance=ExtResource("2_0wfyh")]
+transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 0.22708988, 0, 0.22019887)

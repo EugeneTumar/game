@@ -10,9 +10,20 @@ alpha_antialiasing_mode = 0
 cull_mode = 2
 albedo_texture = ExtResource("2_776f0")
 
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_kbnl5"]
+height = 2.1323242
+
 [node name="flower1" unique_id=343253554 instance=ExtResource("1_g6qm1")]
 transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 0, 0, 0)
 
-[node name="pPlane32" parent="RootNode/pPlane3" parent_id_path=PackedInt32Array(1700872362) index="0" unique_id=773003771]
+[node name="pPlane32" parent="RootNode/pPlane3" parent_id_path=PackedInt32Array(1928646113) index="0" unique_id=1954173772]
 transform = Transform3D(0.9999449, 0, 0.010492784, 0, 1, 0, -0.010492784, 0, 0.9999449, 0, 0, 0)
 material_override = SubResource("StandardMaterial3D_cxdiw")
+
+[node name="Area3D" type="Area3D" parent="." index="1" unique_id=1277720762]
+transform = Transform3D(0.009999449, 0, 0.000104927836, 0, 0.01, 0, -0.000104927836, 0, 0.009999449, 0, 0.0006616211, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=1925748794]
+transform = Transform3D(1.0000001, 0, 9.313226e-10, 0, 1, 0, -9.313226e-10, 0, 1.0000001, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_kbnl5")
+debug_color = Color(0.92941177, 0.1882353, 0.4745098, 0.68235296)
